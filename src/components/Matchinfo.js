@@ -691,7 +691,7 @@ useEffect(() => {
     }
   }
   useEffect(() => {
-      console.log("✅ Updated articles:", articles);
+    //  console.log("✅ Updated articles:", articles);
     }, [articles]);
     return (
       <>
